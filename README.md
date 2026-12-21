@@ -1,115 +1,83 @@
-<!-- Hero Header Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0F2FE,50:7DD3FC,100:0284C7&height=200&section=header&text=Hydervali%20Yalamkur&fontSize=46&fontColor=0F172A&animation=fadeIn&fontAlignY=36&desc=Software%20%7C%20Full-Stack%20%7C%20Cloud%20%7C%20DevOps%20%7C%20AI%2FML%20Engineer&descAlignY=62&descSize=16" width="100%" />
-</p>
-
-<!-- Animated Typing Tagline -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=0284C7&center=true&vCenter=true&width=820&lines=Building+Distributed+Systems%2C+Full-Stack+Apps+%26+Edge+AI;Ex-AWS+%7C+EchoStar+%7C+Deloitte;37+Repositories+%7C+30+Certifications+%7C+Full-Stack+%26+Cloud+Systems;Open+to+Full-Time+Software+Engineering+Roles+Across+the+USA" alt="Typing SVG" />
-</p>
-
-<!-- Primary Action Badges -->
-<p align="center">
-  <a href="https://hyderbuilds.tech" target="_blank">
-    <img src="https://img.shields.io/badge/Live_3D_Portfolio-hyderbuilds.tech-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live 3D Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/hydervaliyalamkur/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hydervali05@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hydervali05@gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=hydervali-yalamkur&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
-</p>
-
----
-
-### Interactive 3D Portfolio Spotlight
-> **Live on Vercel:** [**hyderbuilds.tech**](https://hyderbuilds.tech)  
-> Explore my interactive 3D Earth globe portfolio featuring a **hands-free synthetic AI digital twin** trained on my software engineering experience, synced with **37 GitHub repositories**, LinkedIn roles, recommendations, and **30 professional certifications**.
-
----
-
-### Software Engineering Snapshot & Target Roles
-
-- **Industry Experience:** Former **AWS Engineering Intern** (large-scale distributed infrastructure, reliability, and latency triage), with prior engineering experience across **EchoStar** and **Deloitte**.
-- **What I Build:** Self-healing distributed control planes, client-side edge AI/ML web apps, AI agent safety guardrails, and interactive 3D web applications.
-- **Location & Mobility:** Open to relocating **anywhere in the United States** for full-time software engineering opportunities.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Software_Engineer-0F172A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Full--Stack_Engineer-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Backend_Engineer-0369A1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Frontend_Engineer-0891B2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cloud_Engineer-0284C7?style=flat-square" />
-  <img src="https://img.shields.io/badge/DevOps_Engineer-0F766E?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI_/_ML_Engineer-4F46E5?style=flat-square" />
-  <img src="https://img.shields.io/badge/Forward_Deployed_Engineer_(FDE)-7C3AED?style=flat-square" />
-</p>
-
----
-
-### Flagship Software Systems
-
-| System | Domain | What It Does | Core Stack |
-| :--- | :--- | :--- | :--- |
-| **[hyderbuilds.tech](https://hyderbuilds.tech)** | Interactive 3D & AI | Vercel-deployed 3D portfolio featuring a realistic 3D Earth globe and a talking synthetic AI digital twin synced with 37 repos. | `Three.js` `WebGL` `JavaScript` `Node.js` `Vercel` |
-| **Vagalis** | Edge AI & Web App | Client-side webcam physiological sensing web app using quantized `TCNEdge` + ONNX Runtime Web, 60fps waveforms, SQI gating, and SBAR briefs. | `Python` `ONNX` `DSP` `JavaScript` `Web` |
-| **[VeriFabric](https://github.com/hydervali-yalamkur/verifabric)** | Distributed Systems | Verification-gated, self-healing autonomous control plane with active anomaly probing, automated config verification, and a 3D WebGL visualizer. | `Python` `FastAPI` `WebSockets` `Three.js` `Docker` |
-| **ReasonOS** | AI Agent Safety | AI agent radar and permission-gating software system designed to detect and block hallucinated tool actions before execution. | `Python` `React` `Docker` `Azure` |
-| **Spatial Intent Mapper** | Behavioral ML & API | Rhythm-based spatial intent predictor parsing Google Takeout Location History JSON streams via a high-throughput FastAPI backend. | `Python` `FastAPI` `Uvicorn` |
-
-<details>
-<summary><b>Expand: Engineering Benchmarks & System Highlights</b></summary>
+<!-- ======================================================================= -->
+<!-- HYDERVALI YALAMKUR · NEXT-LEVEL GITHUB PROFILE OVERVIEW                 -->
+<!-- Drop this README.md into: github.com/hydervali-yalamkur/hydervali-yalamkur -->
+<!-- ======================================================================= --><div align="center"><!-- Clickable Animated Cobalt Wave Hero Banner → redirects to hyderbuilds.tech -->
+<a href="https://hyderbuilds.tech" target="_blank">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:1d4ed8,100:38bdf8&height=210&section=header&text=Hydervali%20Yalamkur&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Cloud%20%C2%B7%20AI%2FML%20Software%20Engineer&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Hydervali Yalamkur — Interactive Portfolio at hyderbuilds.tech" />
+</a><!-- Clickable Animated Typing Headline → redirects to hyderbuilds.tech -->
+<a href="https://hyderbuilds.tech" target="_blank">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=1D4ED8&center=true&vCenter=true&width=760&lines=Building+Full-Stack%2C+Cloud+%26+Production+AI+Systems;Rust+%2B+Wasmtime+Sandboxes+%C2%B7+LLM+Gateways+%C2%B7+Hybrid+RAG;Open-Source+Contributor+%40+Anthropic+SDK+%26+OpenTelemetry;M.S.+CS+%40+Georgia+State+(4.20+GPA)+%C2%B7+Open+to+Relocate+USA" alt="Typing SVG" />
+</a><br /><!-- Primary Action Dock (All Clickable Hyperlinks) -->
+<p>
+<a href="https://hyderbuilds.tech" target="_blank">
+<img src="https://img.shields.io/badge/LIVE_PORTFOLIO-hyderbuilds.tech-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio hyderbuilds.tech" />
+</a>
+<a href="https://www.linkedin.com/in/hydervaliyalamkur/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:hydervali05@gmail.com">
+<img src="https://img.shields.io/badge/Email-hydervali05%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+</a>
+<a href="https://hyderbuilds.tech" target="blank">
+<img src="https://img.shields.io/badge/Location-Atlanta%2C_GA%C2%B7_Relocate_USA-EFF6FF?style=for-the-badge&labelColor=1D4ED8&color=0F172A" alt="Open to Relocate Anywhere in USA" />
+</a>
+</p><p>
+<sub>
+🚀 <b>Explore my interactive 3D WebGL portfolio, live project demos, and conversational Ask Hyder AI at <a href="https://hyderbuilds.tech">hyderbuilds.tech ↗</a></b>
+</sub>
+</p></div>⚡ Engineering SnapshotSoftware Engineer specializing in Full-Stack Web Systems, Cloud/DevOps Infrastructure, and Applied AI/ML — shipping resilient backends, Rust/WASI sandboxes, multi-tenant LLM/RAG platforms, and browser-local edge AI.🎓 M.S. in Computer Science, Georgia State University (4.20 / 4.30 GPA) · Atlanta, GA (Open to Relocate Anywhere in the USA)🏢 Engineering experience across AWS, EchoStar (DISH), SES, Deloitte India (Offices of the US), KPMG, Myelin Foundry, and Georgia State University🌐 Live interactive portfolio & AI engineering brief: hyderbuilds.tech🧩 Active upstream open-source contributor to Anthropic Python SDK and CNCF OpenTelemetry🚀 Flagship Systems & Live Engineering BuildsSystemDomain & ArchitectureVerified HighlightsLinksChronoBoxRust (Ed. 2024) · Wasmtime WASI · MCP — 5-crate APFS clonefile(2) CoW workspace isolation, BLAKE3 Snapshot DAG & fuel-capped agent sandbox41.49 ms for 5 isolated forks (1k files) · ~11× faster than git worktree · O(1) rollbackRepo · Docs · IEEE PaperNeuroKinReact · TypeScript · MediaPipe · GPU Web Worker — Local-first webcam biomechanics, One-Euro filter, 4–12 Hz FFT tremor & SQI gating30 fps · 27 ms worker latency · 77.9% GREEN SQI · 0.34 mm static tremorRepo · Portfolio PreviewRelayLLM GatewayFastAPI · Redis · Prometheus/Grafana — Multi-provider LLM proxy with token-bucket rate limits, USD budgets & circuit-breaker failoverAtomic Redis budgets · Auto provider failover · Full latency & cost telemetryRepo · System Design · PaperHybridRAG EnginePython · pgvector/Qdrant · Okapi BM25 · Ragas — Dense + lexical retrieval with Reciprocal Rank Fusion & Cross-Encoder rerankingGrounded citation pipeline · Ragas faithfulness evals · Threat model docsRepo · System Design · PaperAgentMesh WorkflowsLangGraph · PostgreSQL · Celery/Redis · Streamlit — Durable multi-agent orchestrator with checkpoints, Chroma memory & HITL gatesCrash-resumable state · Human-in-the-loop escalation · Ops consoleRepo · HLD · PaperVagalisTypeScript · ONNX Runtime Web · WASM SIMD — Browser-local multimodal physiological digital twin & INT8 drift forecasting224.5 KB INT8 TCNEdge ONNX · Zero raw biometric egress · SQI ≥ 0.70Repo · Portfolio PreviewReasoning-SystemPython · MCP · LangGraph · Claude · Neo4j · Tree-sitter — Autonomous AST + dependency graph code governance platform★ 1 · ⑂ 2 · AI ATL Hackathon · Structural AST graph reasoningRepoVeriFabricPython · Containerlab · FRR · Batfish · Three.js — Verification-gated self-healing digital twin with formal safety checks2.77s avg autonomous recovery · 0% loops · Published IEEE paperRepo · IEEE Paper<details>
+<summary><b>🎬 Watch Live Demo Previews (ChronoBox · RelayLLM · HybridRAG · AgentMesh)</b></summary>
 <br />
-
-- **VeriFabric (Autonomous Control Plane):** Detected injected gray failures via active probing, formally verified candidate state transitions before deployment (blocking faulty configs in 0.61s), and achieved **~2.77s average end-to-end recovery** (**0.62s avg verification time**) across 5 benchmark trials.
-- **Vagalis (Zero-Backend Edge AI):** Built a causal signal-processing pipeline with quantized `TCNEdge` exported to ONNX for in-browser inference, 60fps real-time rendering, and 30-second capture windows.
-- **Breadth:** **37 GitHub repositories** and **30 professional certifications** spanning software engineering, cloud architecture, and AI/ML.
-
-</details>
-
----
-
-### Software Engineering Tech Stack
-
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **Frontend & 3D Web** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=flat-square) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Uvicorn](https://img.shields.io/badge/Uvicorn-2F3E46?style=flat-square) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-| **AI / ML & Edge** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-
----
-
-### Live GitHub Analytics
-
-<p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=hydervali-yalamkur&show_icons=true&theme=transparent&hide_border=true&title_color=0284C7&icon_color=0284C7" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hydervali-yalamkur&layout=compact&theme=transparent&hide_border=true&title_color=0284C7" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hydervali-yalamkur&theme=transparent&hide_border=true&ring=0284C7&fire=0284C7&currStreakLabel=0284C7" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hydervali-yalamkur&bg_color=00000000&color=0284C7&line=38BDF8&point=0F172A&area=true&hide_border=true" width="100%" />
-</p>
-
----
-
-### Contribution Snake
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hydervali-yalamkur/hydervali-yalamkur/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hydervali-yalamkur/hydervali-yalamkur/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/hydervali-yalamkur/hydervali-yalamkur/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
-<!-- Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0F2FE,50:7DD3FC,100:0284C7&height=110&section=footer" width="100%" />
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/hydervali-yalamkur/chronobox">
+<img src="https://raw.githubusercontent.com/hydervali-yalamkur/chronobox/main/demo/chronobox-demo.gif" width="100%" alt="ChronoBox Demo" />
+</a>
+<br /><b>ChronoBox</b> — Rust APFS CoW + Wasmtime Sandbox
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/hydervali-yalamkur/relayllm-gateway">
+<img src="https://raw.githubusercontent.com/hydervali-yalamkur/relayllm-gateway/main/assets/demo.gif" width="100%" alt="RelayLLM Demo" />
+</a>
+<br /><b>RelayLLM Gateway</b> — Multi-Provider LLM Proxy
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/hydervali-yalamkur/hybridrag-engine">
+<img src="https://raw.githubusercontent.com/hydervali-yalamkur/hybridrag-engine/main/assets/demo.gif" width="100%" alt="HybridRAG Demo" />
+</a>
+<br /><b>HybridRAG Engine</b> — Dense + BM25 + RRF + Rerank
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/hydervali-yalamkur/agentmesh-workflows">
+<img src="https://raw.githubusercontent.com/hydervali-yalamkur/agentmesh-workflows/main/assets/demo.gif" width="100%" alt="AgentMesh Demo" />
+</a>
+<br /><b>AgentMesh Workflows</b> — Durable Multi-Agent Runtime
+</td>
+</tr>
+</table>
+</div>
+</details>🧩 Open Source Contributions (Upstream Pull Requests)RepositoryPull RequestEngineering Impactanthropics/anthropic-sdk-pythonPR #2174 (Issue #2154)Added optional tool_dispatch_hook (5 files · +762 / −41) exposing tool_use.caller and container.id for agentic observability & policy gatingopen-telemetry/opentelemetry-pythonPR #6108 (Issue #5890)Wired _set_meter_provider(self), emitted error.type on collect() failure & fixed double _component_counter increments (424 pytest passing, ruff & pyright clean)open-telemetry/opentelemetry-python-contribPR #5520 (Issue #5510)Enabled standalone create_aiohttp_middleware() initialization without prior instrument(), preserving legacy fallback with 4 new integration tests🛠️ Engineering Stack<div align="center">
+<a href="https://hyderbuilds.tech" target="_blank">
+<img src="https://skillicons.dev/icons?i=python,ts,rust,cpp,java,go,react,nextjs,tailwind,fastapi,django,nodejs,postgres,redis,docker,kubernetes,terraform,aws,gcp,pytorch,threejs,linux,git,githubactions&perline=12" alt="Core Engineering Stack" />
+</a>
+</div><br />Languages & Systems: Python · TypeScript · Rust (Edition 2024) · C++ (C++17/20) · Java · Go · SQL · Wasmtime / WASI · gRPCFull-Stack & Interactive UI: React 19 · Next.js · Tailwind CSS · FastAPI · Django REST · Node.js · Three.js / WebGL · Web Workers (GPU) · WebGPU · Swift / iOS & MobileCloud, DevOps & Observability: AWS · GCP · Kubernetes · Docker · Terraform · GitOps (ArgoCD) · OpenTelemetry · Prometheus & Grafana · Kafka · eBPF · GitHub ActionsAI / ML & Edge Compute: PyTorch · CUDA & GPU Computing · LLMs & Hybrid RAG (BM25 + RRF) · LangGraph & MCP · Claude & Gemini APIs · pgvector / Qdrant · Ragas Evals · ONNX / INT8 Quantization · MediaPipe<details>
+<summary><b>💼 Experience & Education Timeline (9 Roles · M.S. CS 4.20 GPA)</b></summary>
+<br />Amazon Web Services (AWS) — Engineering Intern (Seattle, WA · Sep–Dec 2026)SES — Innovation Engineering Intern (Atlanta, GA · Jun–Aug 2026)Georgia State University (IIT) — Graduate Research Assistant (Atlanta, GA · Jan 2025–May 2026) — RCII Platform & GSU Mobile AppEchoStar (DISH / Boost Mobile) — Cloud Engineer Intern (Denver, CO · Jun–Aug 2025) — GitOps, AWS, CI/CD, Observability & AI Anomaly-Detection POCsGeorgia State University (Data Mining Lab) — Graduate Research Assistant (Atlanta, GA · Aug–Dec 2024) — NASA FINESST SWAN-SF 2.0 ML ResearchKPMG India — Associate Consultant (Bengaluru · Dec 2023–Jul 2024) — Python & Enterprise SystemsMyelin Foundry — AI/Data Consultant (Bengaluru · Aug–Dec 2023) — PySpark & NumPy Data PipelinesDeloitte India (Offices of the US) — Business Technology Analyst (Hyderabad · Jul 2021–Jul 2023) — Full-Stack AngularJS, Django REST, TypeScript & CI/CDEducation: M.S. Computer Science, Georgia State University (4.20 / 4.30 GPA) · B.Tech CSE, SRM IST Chennai (3.8 / 4.0 GPA)</details>📊 Live Contribution Activity<div align="center">
+<!-- Powered by .github/workflows/snake.yml -->
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hydervali-yalamkur/hydervali-yalamkur/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hydervali-yalamkur/hydervali-yalamkur/output/github-contribution-grid-snake.svg" />
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/hydervali-yalamkur/hydervali-yalamkur/output/github-contribution-grid-snake.svg" width="100%" />
+</picture><br /><a href="https://hyderbuilds.tech" target="_blank">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hydervali-yalamkur&theme=transparent&ring=1D4ED8&fire=38BDF8&currStreakLabel=1D4ED8&sideLabels=475569&dates=64748B&stroke=CBD5E1&border=CBD5E1&border_radius=12" height="165" alt="GitHub Streak" />
+</a>
+</div><!-- Clickable Footer Wave Banner → redirects to hyderbuilds.tech -->
+<div align="center">
+<a href="https://hyderbuilds.tech" target="_blank">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,45:1d4ed8,100:0f172a&height=115&section=footer&text=Visit%20hyderbuilds.tech%20%E2%86%97&fontSize=22&fontColor=ffffff&fontAlignY=72" width="100%" alt="Visit hyderbuilds.tech" />
+</a>
+</div>
