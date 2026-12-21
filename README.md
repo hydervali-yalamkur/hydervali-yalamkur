@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://hydervali-yalamkur.vercel.app">
-  <img src="./banner.jpg" width="100%" alt="Hydervali Yalamkur — Full-Stack, Cloud & AI/ML Software Engineer" />
+  <img src="./banner.gif" width="100%" alt="Hydervali Yalamkur — Full-Stack, Cloud & AI/ML Software Engineer" />
 </a>
 
 <br />
