@@ -1,9 +1,8 @@
 <div align="center">
 
-# Hydervali Yalamkur
-
-**Software Engineer · Full-Stack Systems · Cloud Infrastructure · Applied AI/ML**  
-<sub>M.S. CS @ Georgia State University (`4.20 / 4.30 GPA`) · Atlanta, GA · Open to Relocate Anywhere in the USA</sub>
+<a href="https://hydervali-yalamkur.vercel.app">
+  <img src="./banner.jpg" width="100%" alt="Hydervali Yalamkur — Full-Stack, Cloud & AI/ML Software Engineer" />
+</a>
 
 <br />
 
@@ -19,6 +18,8 @@
   </a>
 </p>
 
+<sub>M.S. CS @ Georgia State University (<b>4.20 / 4.30 GPA</b>) · Atlanta, GA · <b>Open to Relocate Anywhere in the USA</b></sub>
+
 </div>
 
 ---
@@ -27,8 +28,8 @@
 
 I build **low-latency systems, cloud-native platforms, and production AI infrastructure**—bridging systems programming (`Rust`, `C++`, `Python`) with full-stack product delivery (`TypeScript`, `React/Next.js`, `FastAPI`, `AWS/K8s`).
 
-- 🏢 **Experience:** Engineering roles across **AWS**, **Deloitte**, **KPMG**, **EchoStar (DISH Wireless/Boost Mobile)**, **SES Satellites**, **Myelin Foundry**, and **Georgia State University**.
-- 🎯 **2027 Full-Time Roles:** Targeting **Software Engineer (Full-Stack / Backend / Cloud / AI-ML / FDE)** across the US.
+- 🏢 **Experience:** Engineering roles across **AWS**, **EchoStar (DISH)**, **SES**, **Deloitte India (US Offices)**, **KPMG**, **Myelin Foundry**, and **Georgia State University**.
+- 🎯 **Full-Time Roles:** Targeting **Software Engineer (Full-Stack / Backend / Cloud / AI-ML / FDE)** across the US.
 - 🌐 **Interactive Portfolio & Ask Hyder AI:** **[hyderbuilds.tech ↗](https://hydervali-yalamkur.vercel.app)**
 
 ---
